@@ -1,0 +1,27 @@
+import React from "react";
+import Navbar from "./navbar";
+import { Route, Routes } from "react-router";
+import Homepage from "./homepage";
+import Product from "./product";
+import About from "./about";
+import Contact from "./contact";
+import Profile from "./profile";
+import NotFound from "./notFound";
+
+const RouterComp = () => {
+  return (
+    <>
+      <Navbar />
+      <Routes>
+        <Route path="/home" element={<Homepage />} />
+        <Route path="/product" element={<Product />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/contact" element={<Contact />} />
+        <Route path="/profile" element={<Profile />} />
+        <Route path="*" element={<NotFound />} />
+      </Routes>
+    </>
+  );
+};
+
+export default RouterComp;
